@@ -1,0 +1,117 @@
+{
+  "datasets": {
+    "crop": {
+      "url": "https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset",
+      "license": "Apache 2.0",
+      "obtained": "2026-12-28",
+      "files": {
+        "Crop_recommendation.csv": {
+          "rows": 2200,
+          "columns": [
+            "N",
+            "P",
+            "K",
+            "temperature",
+            "humidity",
+            "ph",
+            "rainfall",
+            "label"
+          ],
+          "sha256": "54a5a6e5408668e668667efc50de2fc867c1b875e0431b4f54dd331b0a109a4e",
+          "missing_values": 0,
+          "duplicate_rows": 0
+        }
+      }
+    },
+    "yield": {
+      "url": "https://www.kaggle.com/datasets/akshatgupta7/crop-yield-in-indian-states-dataset",
+      "license": "CC BY-SA 4.0",
+      "obtained": "2026-12-28",
+      "files": {
+        "crop_yield.csv": {
+          "rows": 19689,
+          "columns": [
+            "Crop",
+            "Crop_Year",
+            "Season",
+            "State",
+            "Area",
+            "Production",
+            "Annual_Rainfall",
+            "Fertilizer",
+            "Pesticide",
+            "Yield"
+          ],
+          "sha256": "ab9bc356b1f8107d490376cec24450a0e2906322ad25788ab22fb32537ab1f8f",
+          "missing_values": 0,
+          "duplicate_rows": 0
+        }
+      }
+    },
+    "rainfall": {
+      "url": "https://www.kaggle.com/datasets/rajanand/rainfall-in-india",
+      "license": "CC BY-SA 4.0",
+      "obtained": "2026-12-28",
+      "files": {
+        "rainfall in india 1901-2015.csv": {
+          "rows": 4116,
+          "columns": [
+            "SUBDIVISION",
+            "YEAR",
+            "JAN",
+            "FEB",
+            "MAR",
+            "APR",
+            "MAY",
+            "JUN",
+            "JUL",
+            "AUG",
+            "SEP",
+            "OCT",
+            "NOV",
+            "DEC",
+            "ANNUAL",
+            "Jan-Feb",
+            "Mar-May",
+            "Jun-Sep",
+            "Oct-Dec"
+          ],
+          "sha256": "635c98a69f07e6ab028414d2411a1e3b4c9ac4b7a5ee4748701a32297d939de7",
+          "missing_values": 134,
+          "duplicate_rows": 0
+        },
+        "district wise rainfall normal.csv": {
+          "rows": 641,
+          "columns": [
+            "STATE_UT_NAME",
+            "DISTRICT",
+            "JAN",
+            "FEB",
+            "MAR",
+            "APR",
+            "MAY",
+            "JUN",
+            "JUL",
+            "AUG",
+            "SEP",
+            "OCT",
+            "NOV",
+            "DEC",
+            "ANNUAL",
+            "Jan-Feb",
+            "Mar-May",
+            "Jun-Sep",
+            "Oct-Dec"
+          ],
+          "sha256": "4e48318212980786c60a727b1b69f07d6844391040ea376e6a7ed8de5933b484",
+          "missing_values": 0,
+          "duplicate_rows": 0
+        }
+      }
+    }
+  },
+  "comparison": {
+    "byte_identical": true,
+    "rows_only_in_kaggle_copy": 0
+  }
+}

@@ -1,0 +1,9 @@
+# Exact pins: the joblib artifact must be loaded with the scikit-learn that wrote it.
+fastapi==0.170.0
+uvicorn==0.58.0
+pydantic==2.14.4
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
