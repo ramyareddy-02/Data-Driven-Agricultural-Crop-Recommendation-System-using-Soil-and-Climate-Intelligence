@@ -1,0 +1,890 @@
+{
+  "version": "1.0.0",
+  "retrieved": "2026-12-28",
+  "sources": [
+    "fao-ecocrop",
+    "fao-iwm3"
+  ],
+  "crops": {
+    "apple": {
+      "name": "Apple",
+      "scientific_name": "Malus domestica",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1407",
+      "temperature_c": {
+        "optimal": [
+          14.0,
+          27.0
+        ],
+        "absolute": [
+          8.0,
+          33.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          700.0,
+          2500.0
+        ],
+        "absolute": [
+          500.0,
+          3200.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.0,
+          7.0
+        ],
+        "absolute": [
+          4.5,
+          8.0
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, light",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "banana": {
+      "name": "Banana",
+      "scientific_name": "Musa sp.",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2483",
+      "temperature_c": {
+        "optimal": [
+          22.0,
+          32.0
+        ],
+        "absolute": [
+          13.0,
+          38.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          2400.0,
+          2700.0
+        ],
+        "absolute": [
+          2000.0,
+          3500.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.0,
+          7.0
+        ],
+        "absolute": [
+          4.5,
+          7.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": "high",
+      "drought_sensitive_period": "throughout growth"
+    },
+    "blackgram": {
+      "name": "Black gram (urad)",
+      "scientific_name": "Vigna mungo",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2149",
+      "temperature_c": {
+        "optimal": [
+          22.0,
+          35.0
+        ],
+        "absolute": [
+          8.0,
+          40.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          650.0,
+          900.0
+        ],
+        "absolute": [
+          530.0,
+          2430.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          6.5
+        ],
+        "absolute": [
+          4.5,
+          7.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "heavy, medium",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "chickpea": {
+      "name": "Chickpea",
+      "scientific_name": "Cicer arietinum",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2479",
+      "temperature_c": {
+        "optimal": [
+          15.0,
+          29.0
+        ],
+        "absolute": [
+          7.0,
+          35.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          600.0,
+          1000.0
+        ],
+        "absolute": [
+          300.0,
+          1800.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.0,
+          8.5
+        ],
+        "absolute": [
+          4.7,
+          9.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "heavy, medium",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "coconut": {
+      "name": "Coconut",
+      "scientific_name": "Cocos nucifera",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=744",
+      "temperature_c": {
+        "optimal": [
+          22.0,
+          34.0
+        ],
+        "absolute": [
+          14.0,
+          38.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1200.0,
+          2400.0
+        ],
+        "absolute": [
+          650.0,
+          4000.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.0,
+          8.0
+        ],
+        "absolute": [
+          4.3,
+          8.7
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, light",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "coffee": {
+      "name": "Coffee (arabica)",
+      "scientific_name": "Coffea arabica",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=749",
+      "temperature_c": {
+        "optimal": [
+          14.0,
+          28.0
+        ],
+        "absolute": [
+          10.0,
+          34.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1400.0,
+          2300.0
+        ],
+        "absolute": [
+          750.0,
+          4200.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.0
+        ],
+        "absolute": [
+          4.3,
+          8.4
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "cotton": {
+      "name": "Cotton",
+      "scientific_name": "Gossypium hirsutum",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1160",
+      "temperature_c": {
+        "optimal": [
+          22.0,
+          36.0
+        ],
+        "absolute": [
+          15.0,
+          42.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          750.0,
+          1200.0
+        ],
+        "absolute": [
+          450.0,
+          1500.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.0,
+          7.5
+        ],
+        "absolute": [
+          5.0,
+          9.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "heavy, medium",
+      "drought_sensitivity": "low",
+      "drought_sensitive_period": "flowering and boll formation"
+    },
+    "grapes": {
+      "name": "Grapes",
+      "scientific_name": "Vitis vinifera",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2160",
+      "temperature_c": {
+        "optimal": [
+          18.0,
+          30.0
+        ],
+        "absolute": [
+          10.0,
+          38.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          700.0,
+          850.0
+        ],
+        "absolute": [
+          400.0,
+          1200.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.5
+        ],
+        "absolute": [
+          4.5,
+          8.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": "low-medium",
+      "drought_sensitive_period": "vegetative period and flowering"
+    },
+    "jute": {
+      "name": "Jute",
+      "scientific_name": "Corchorus capsularis",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=4849",
+      "temperature_c": {
+        "optimal": [
+          20.0,
+          37.0
+        ],
+        "absolute": [
+          13.0,
+          45.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1500.0,
+          3000.0
+        ],
+        "absolute": [
+          900.0,
+          3600.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.5,
+          7.0
+        ],
+        "absolute": [
+          5.0,
+          8.6
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "heavy, medium",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "kidneybeans": {
+      "name": "Kidney beans",
+      "scientific_name": "Phaseolus vulgaris",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1668",
+      "temperature_c": {
+        "optimal": [
+          16.0,
+          25.0
+        ],
+        "absolute": [
+          7.0,
+          32.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          500.0,
+          2000.0
+        ],
+        "absolute": [
+          300.0,
+          4300.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.5
+        ],
+        "absolute": [
+          4.0,
+          9.0
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": "medium-high",
+      "drought_sensitive_period": "flowering and pod filling"
+    },
+    "lentil": {
+      "name": "Lentil",
+      "scientific_name": "Lens culinaris",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=7209",
+      "temperature_c": {
+        "optimal": [
+          15.0,
+          29.0
+        ],
+        "absolute": [
+          5.0,
+          32.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          600.0,
+          1000.0
+        ],
+        "absolute": [
+          250.0,
+          2500.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.5
+        ],
+        "absolute": [
+          4.5,
+          8.2
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "heavy, medium",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "maize": {
+      "name": "Maize",
+      "scientific_name": "Zea mays ssp. mays",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=238663",
+      "temperature_c": {
+        "optimal": [
+          18.0,
+          33.0
+        ],
+        "absolute": [
+          10.0,
+          47.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          600.0,
+          1200.0
+        ],
+        "absolute": [
+          400.0,
+          1800.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.0,
+          7.0
+        ],
+        "absolute": [
+          4.5,
+          8.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": "medium-high",
+      "drought_sensitive_period": "flowering and grain filling"
+    },
+    "mango": {
+      "name": "Mango",
+      "scientific_name": "Mangifera indica",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1416",
+      "temperature_c": {
+        "optimal": [
+          24.0,
+          30.0
+        ],
+        "absolute": [
+          8.0,
+          48.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          600.0,
+          1500.0
+        ],
+        "absolute": [
+          300.0,
+          2600.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.5
+        ],
+        "absolute": [
+          4.3,
+          8.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, light",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "mothbeans": {
+      "name": "Moth beans",
+      "scientific_name": "Vigna aconitifolia",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2524",
+      "temperature_c": {
+        "optimal": [
+          24.0,
+          32.0
+        ],
+        "absolute": [
+          13.0,
+          45.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          500.0,
+          900.0
+        ],
+        "absolute": [
+          400.0,
+          2500.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.5,
+          7.5
+        ],
+        "absolute": [
+          5.0,
+          8.0
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "light",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "mungbean": {
+      "name": "Mung bean (green gram)",
+      "scientific_name": "Vigna radiata",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2150",
+      "temperature_c": {
+        "optimal": [
+          21.0,
+          36.0
+        ],
+        "absolute": [
+          8.0,
+          40.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          650.0,
+          900.0
+        ],
+        "absolute": [
+          500.0,
+          1250.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          6.2
+        ],
+        "absolute": [
+          4.3,
+          8.3
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "muskmelon": {
+      "name": "Muskmelon",
+      "scientific_name": "Cucumis melo",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=815",
+      "temperature_c": {
+        "optimal": [
+          18.0,
+          30.0
+        ],
+        "absolute": [
+          9.0,
+          35.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1000.0,
+          1300.0
+        ],
+        "absolute": [
+          900.0,
+          2500.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.0,
+          7.5
+        ],
+        "absolute": [
+          5.0,
+          8.7
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "orange": {
+      "name": "Orange",
+      "scientific_name": "Citrus sinensis",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=720",
+      "temperature_c": {
+        "optimal": [
+          20.0,
+          30.0
+        ],
+        "absolute": [
+          13.0,
+          38.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1200.0,
+          2000.0
+        ],
+        "absolute": [
+          450.0,
+          2700.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.0,
+          6.0
+        ],
+        "absolute": [
+          4.0,
+          8.3
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, light",
+      "drought_sensitivity": "low-medium",
+      "drought_sensitive_period": "flowering and fruit setting"
+    },
+    "papaya": {
+      "name": "Papaya",
+      "scientific_name": "Carica papaya",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=630",
+      "temperature_c": {
+        "optimal": [
+          21.0,
+          30.0
+        ],
+        "absolute": [
+          12.0,
+          44.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1500.0,
+          2500.0
+        ],
+        "absolute": [
+          1000.0,
+          3000.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.0
+        ],
+        "absolute": [
+          4.5,
+          8.0
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, organic",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "pigeonpeas": {
+      "name": "Pigeon pea (red gram)",
+      "scientific_name": "Cajanus cajan",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=576",
+      "temperature_c": {
+        "optimal": [
+          18.0,
+          38.0
+        ],
+        "absolute": [
+          10.0,
+          45.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          600.0,
+          1500.0
+        ],
+        "absolute": [
+          400.0,
+          4000.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.0,
+          7.0
+        ],
+        "absolute": [
+          4.5,
+          8.4
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium, light",
+      "drought_sensitivity": "low",
+      "drought_sensitive_period": null
+    },
+    "pomegranate": {
+      "name": "Pomegranate",
+      "scientific_name": "Punica granatum",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1829",
+      "temperature_c": {
+        "optimal": [
+          23.0,
+          32.0
+        ],
+        "absolute": [
+          8.0,
+          40.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          900.0,
+          1200.0
+        ],
+        "absolute": [
+          400.0,
+          4200.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.5,
+          7.5
+        ],
+        "absolute": [
+          5.8,
+          8.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "heavy, medium",
+      "drought_sensitivity": null,
+      "drought_sensitive_period": null
+    },
+    "rice": {
+      "name": "Rice",
+      "scientific_name": "Oryza sativa",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1574",
+      "temperature_c": {
+        "optimal": [
+          20.0,
+          30.0
+        ],
+        "absolute": [
+          10.0,
+          36.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          1500.0,
+          2000.0
+        ],
+        "absolute": [
+          1000.0,
+          4000.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          5.5,
+          7.0
+        ],
+        "absolute": [
+          4.5,
+          9.0
+        ]
+      },
+      "drainage": "poorly (saturated >50% of year)",
+      "soil_depth": "medium (50-150 cm)",
+      "soil_texture": "wide",
+      "drought_sensitivity": "high",
+      "drought_sensitive_period": "head development and flowering"
+    },
+    "watermelon": {
+      "name": "Watermelon",
+      "scientific_name": "Citrullus lanatus",
+      "ecocrop_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=708",
+      "temperature_c": {
+        "optimal": [
+          20.0,
+          35.0
+        ],
+        "absolute": [
+          15.0,
+          40.0
+        ]
+      },
+      "annual_rainfall_mm": {
+        "optimal": [
+          500.0,
+          700.0
+        ],
+        "absolute": [
+          400.0,
+          1800.0
+        ]
+      },
+      "ph": {
+        "optimal": [
+          6.0,
+          7.0
+        ],
+        "absolute": [
+          5.5,
+          7.5
+        ]
+      },
+      "drainage": "well (dry spells)",
+      "soil_depth": "deep (>>150 cm)",
+      "soil_texture": "medium",
+      "drought_sensitivity": "medium-high",
+      "drought_sensitive_period": "flowering and fruit filling"
+    }
+  }
+}

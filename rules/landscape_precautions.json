@@ -1,0 +1,408 @@
+{
+  "version": "1.0.0",
+  "how_it_works": "A rule fires when every condition in `when` matches a fact about the request. Field rules fire once; crop rules are checked for each recommended crop. Rules never change the model's ranking or probabilities.",
+  "rules": [
+    {
+      "id": "PLN-01",
+      "version": "1.0.0",
+      "category": "drainage",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plains"
+        ]
+      },
+      "title": "Remove standing water early",
+      "guidance": "After heavy rain, open field outlets and drain excess water as early as possible. Level ground sheds water slowly, so check that every plot has a working outlet before the monsoon.",
+      "sources": [
+        "crida-contingency-karimnagar"
+      ]
+    },
+    {
+      "id": "PLN-02",
+      "version": "1.0.0",
+      "category": "drainage",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plains"
+        ]
+      },
+      "title": "On black soil, consider broad bed and furrow",
+      "guidance": "If the field has black soil, a broad bed and furrow layout helps drain excess water. This does not apply to light red soils that already drain freely.",
+      "sources": [
+        "crida-soilwater-2019"
+      ]
+    },
+    {
+      "id": "PLN-03",
+      "version": "1.0.0",
+      "category": "drainage",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plains"
+        ],
+        "season": [
+          "kharif",
+          null
+        ]
+      },
+      "title": "Use raised beds or ridges for monsoon crops",
+      "guidance": "Raised beds and ridge-and-furrow store moisture in dry spells and carry away excess water in heavy rain, so they cover both risks in the monsoon season.",
+      "sources": [
+        "crida-resilient-2025"
+      ]
+    },
+    {
+      "id": "PLN-10",
+      "version": "1.0.0",
+      "category": "waterlogging",
+      "scope": "crop",
+      "when": {
+        "landscape": [
+          "plains"
+        ],
+        "crop_drainage": [
+          "well"
+        ]
+      },
+      "title": "{crop}: needs well-drained soil",
+      "guidance": "FAO lists well-drained soil for {crop}. On plains, choose a plot that does not hold water after rain, or improve drainage before planting.",
+      "sources": [
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "PLN-11",
+      "version": "1.0.0",
+      "category": "waterlogging",
+      "scope": "crop",
+      "when": {
+        "landscape": [
+          "plains"
+        ],
+        "crop_drainage": [
+          "poor"
+        ]
+      },
+      "title": "{crop}: suits saturated soil, but keep an outlet",
+      "guidance": "FAO lists soils saturated for much of the year as suitable for {crop}, so level land that holds water is less of a problem. Excess flood water should still be drained out.",
+      "sources": [
+        "fao-ecocrop",
+        "crida-contingency-karimnagar"
+      ]
+    },
+    {
+      "id": "PLT-01",
+      "version": "1.0.0",
+      "category": "erosion",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plateau"
+        ]
+      },
+      "title": "Bund along the contour on sloping red soil",
+      "guidance": "For red soils (Alfisols) on slopes steeper than 1.5%, ICAR-CRIDA rates contour bunding as the most promising measure. Measure the slope first; flatter land needs lighter measures.",
+      "sources": [
+        "crida-rainwater-2025"
+      ]
+    },
+    {
+      "id": "PLT-02",
+      "version": "1.0.0",
+      "category": "runoff",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plateau"
+        ]
+      },
+      "title": "Plough and sow across the slope",
+      "guidance": "Working across the slope, together with trench-cum-bunding or contour bunding, slows runoff. ICAR-CRIDA reports 12-22% higher yields than fields without bunding.",
+      "sources": [
+        "crida-resilient-2025"
+      ]
+    },
+    {
+      "id": "PLT-03",
+      "version": "1.0.0",
+      "category": "moisture",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plateau"
+        ]
+      },
+      "title": "Open conservation furrows between rows",
+      "guidance": "In rainfed crops, open furrows parallel to the rows and across the slope 3-4 weeks after germination. They hold rain in dry spells and drain excess in heavy rain. The method was demonstrated in Vikarabad district.",
+      "sources": [
+        "crida-rainwater-2025",
+        "crida-farmerfirst-2025"
+      ]
+    },
+    {
+      "id": "PLT-04",
+      "version": "1.0.0",
+      "category": "moisture",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plateau"
+        ]
+      },
+      "title": "Keep the soil covered",
+      "guidance": "Mulch works on all slopes to cut evaporation and hold soil moisture. Cover crops protect the soil in the off-season.",
+      "sources": [
+        "crida-rainwater-2025"
+      ]
+    },
+    {
+      "id": "PLT-05",
+      "version": "1.0.0",
+      "category": "water availability",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plateau"
+        ],
+        "irrigation": [
+          "rainfed",
+          "limited",
+          null
+        ]
+      },
+      "title": "Store runoff for dry spells",
+      "guidance": "A farm pond can store runoff for protective irrigation. In CRIDA's Farmer FIRST villages, ponds allowed irrigation in dry periods and a second crop. Whether a pond needs lining depends on the soil.",
+      "sources": [
+        "crida-farmerfirst-2025",
+        "crida-rainwater-2025"
+      ]
+    },
+    {
+      "id": "PLT-06",
+      "version": "1.0.0",
+      "category": "moisture",
+      "scope": "field",
+      "when": {
+        "landscape": [
+          "plateau"
+        ]
+      },
+      "title": "On light soil, add tank silt",
+      "guidance": "If the soil is light-textured, applying desilted tank or pond silt raises its water-holding capacity. ICAR-CRIDA reports 16-22% higher yields than without silt.",
+      "sources": [
+        "crida-resilient-2025"
+      ]
+    },
+    {
+      "id": "PLT-10",
+      "version": "1.0.0",
+      "category": "water availability",
+      "scope": "crop",
+      "when": {
+        "landscape": [
+          "plateau"
+        ],
+        "crop_drought": [
+          "high",
+          "medium-high"
+        ]
+      },
+      "title": "{crop}: sensitive to water shortage",
+      "guidance": "FAO rates {crop} as {drought} in sensitivity to water shortage; the critical period is {period}. On plateau land, plan stored or protective water for that period.",
+      "sources": [
+        "fao-iwm3"
+      ]
+    },
+    {
+      "id": "PLT-11",
+      "version": "1.0.0",
+      "category": "water availability",
+      "scope": "crop",
+      "when": {
+        "landscape": [
+          "plateau"
+        ],
+        "crop_drought": [
+          "low",
+          "low-medium"
+        ]
+      },
+      "title": "{crop}: copes better with short dry spells",
+      "guidance": "FAO rates {crop} as {drought} in sensitivity to water shortage, which is an advantage where runoff is quick. It still needs moisture conservation.",
+      "sources": [
+        "fao-iwm3"
+      ]
+    },
+    {
+      "id": "IRR-01",
+      "version": "1.0.0",
+      "category": "irrigation",
+      "scope": "crop",
+      "when": {
+        "irrigation": [
+          "rainfed"
+        ],
+        "crop_drought": [
+          "high"
+        ]
+      },
+      "title": "{crop}: risky without irrigation",
+      "guidance": "FAO rates {crop} as highly sensitive to water shortage: even a small shortage reduces yield considerably. You selected rainfed, so confirm a water source before choosing it.",
+      "sources": [
+        "fao-iwm3"
+      ]
+    },
+    {
+      "id": "IRR-02",
+      "version": "1.0.0",
+      "category": "irrigation",
+      "scope": "field",
+      "when": {
+        "irrigation": [
+          "limited"
+        ]
+      },
+      "title": "Use micro-irrigation where water is limited",
+      "guidance": "Micro-irrigation delivers water to the root zone and minimises losses to evaporation and runoff.",
+      "sources": [
+        "crida-rainwater-2025"
+      ]
+    },
+    {
+      "id": "ZON-01",
+      "version": "1.0.0",
+      "category": "irrigation",
+      "scope": "field",
+      "when": {
+        "season": [
+          "rabi",
+          "summer"
+        ],
+        "zone": [
+          "northern",
+          "central",
+          "southern"
+        ]
+      },
+      "title": "Little rain falls outside the monsoon",
+      "guidance": "{zone} receives {sw}% of its {rain} mm average annual rainfall in the southwest monsoon. A {season} crop depends mostly on stored soil moisture or irrigation.",
+      "sources": [
+        "skltghu-zones"
+      ]
+    },
+    {
+      "id": "ZON-10",
+      "version": "1.0.0",
+      "category": "climate fit",
+      "scope": "crop",
+      "when": {
+        "crop_rain_fit": [
+          "below_absolute"
+        ]
+      },
+      "title": "{crop}: needs more water than {zone} receives",
+      "guidance": "{zone} averages {rain} mm of rain a year. FAO's lowest workable annual figure for {crop} is {rain_abs} mm, so it would depend on assured irrigation.",
+      "sources": [
+        "skltghu-zones",
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "ZON-11",
+      "version": "1.0.0",
+      "category": "climate fit",
+      "scope": "crop",
+      "when": {
+        "crop_rain_fit": [
+          "below_optimal"
+        ]
+      },
+      "title": "{crop}: may need extra water in {zone}",
+      "guidance": "{zone} averages {rain} mm of rain a year, below FAO's preferred minimum of {rain_opt} mm for {crop}. Plan supplemental water.",
+      "sources": [
+        "skltghu-zones",
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "SOI-01",
+      "version": "1.0.0",
+      "category": "soil",
+      "scope": "crop",
+      "when": {
+        "crop_ph_fit": [
+          "outside_optimal"
+        ]
+      },
+      "title": "Soil pH is not ideal for {crop}",
+      "guidance": "Your pH of {ph} is outside FAO's preferred range of {ph_opt} for {crop}, though still within its tolerated range of {ph_abs}. Ask a soil laboratory whether correction is worthwhile.",
+      "sources": [
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "SOI-02",
+      "version": "1.0.0",
+      "category": "soil",
+      "scope": "crop",
+      "when": {
+        "crop_ph_fit": [
+          "outside_absolute"
+        ]
+      },
+      "title": "Soil pH is unsuitable for {crop}",
+      "guidance": "Your pH of {ph} is outside the range FAO lists as tolerated by {crop} ({ph_abs}). Do not plant it without soil correction and expert advice.",
+      "sources": [
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "CLI-01",
+      "version": "1.0.0",
+      "category": "climate fit",
+      "scope": "crop",
+      "when": {
+        "crop_temp_fit": [
+          "outside_absolute"
+        ]
+      },
+      "title": "Temperature is unsuitable for {crop}",
+      "guidance": "The temperature you entered ({temperature} °C) is outside the range FAO lists as tolerated by {crop} ({temp_abs} °C).",
+      "sources": [
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "CLI-02",
+      "version": "1.0.0",
+      "category": "climate fit",
+      "scope": "crop",
+      "when": {
+        "crop_zone_temp_fit": [
+          "above_optimal"
+        ]
+      },
+      "title": "{crop}: prefers cooler conditions than {zone}",
+      "guidance": "{zone} has an annual mean temperature of {zone_temp} °C. FAO's preferred range for {crop} is {temp_opt} °C, so check local suitability before choosing it.",
+      "sources": [
+        "skltghu-zones",
+        "fao-ecocrop"
+      ]
+    },
+    {
+      "id": "FER-01",
+      "version": "1.0.0",
+      "category": "fertiliser",
+      "scope": "field",
+      "when": {},
+      "title": "Base fertiliser on a soil test",
+      "guidance": "Use the nutrient dosage on a Soil Health Card or from a soil laboratory. This tool gives no fertiliser quantities, because the N, P and K values in its training data have no verified unit.",
+      "sources": [
+        "pib-shc-2025"
+      ]
+    }
+  ]
+}

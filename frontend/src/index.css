@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, 'Noto Sans', sans-serif;
+  --color-ink: #14231b;
+  --color-muted: #55635a;
+  --color-line: #d8dfd9;
+  --color-ground: #f3f6f2;
+  --color-forest: #123b2a;
+  --color-leaf: #1b7a4b;
+  --color-tint: #e6f2ea;
+  --color-clay: #9a4a12;
+  --color-clay-tint: #fdf1e6;
+}
+
+@layer base {
+  html { color-scheme: light; scroll-padding-top: 5rem; }
+  body { @apply bg-ground text-ink antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--color-leaf); outline-offset: 2px; }
+  a:not([class]) { @apply text-leaf underline underline-offset-2; }
+  table { font-variant-numeric: tabular-nums; }
+}
+
+@media print {
+  @page { margin: 14mm; }
+  body { background: white; }
+  .no-print { display: none !important; }
+  section, tr, li { break-inside: avoid; }
+}

@@ -1,0 +1,47 @@
+{
+  "skltghu-zones": {
+    "title": "Agro Climatic Zones of Telangana",
+    "publisher": "Sri Konda Laxman Telangana Horticultural University",
+    "url": "https://skltghu.ac.in/research/agro-climatic-zones/"
+  },
+  "fao-ecocrop": {
+    "title": "EcoCrop crop data sheets",
+    "publisher": "FAO",
+    "url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/home"
+  },
+  "fao-iwm3": {
+    "title": "Irrigation Water Management Training Manual 3, chapter 2 (tables 1 and 2)",
+    "publisher": "FAO",
+    "url": "https://www.fao.org/4/T7202E/t7202e05.htm"
+  },
+  "crida-rainwater-2025": {
+    "title": "Rainwater conservation, management and governance in rainfed areas. Indian Farming 75(01): 14-17, January 2025",
+    "publisher": "ICAR-CRIDA, Hyderabad",
+    "url": "https://epubs.icar.org.in/index.php/IndFarm/article/download/163879/59162/452059"
+  },
+  "crida-resilient-2025": {
+    "title": "Scalable climate resilient technologies in diverse rainfed agro-ecologies. Indian Farming 75(01): 73-77, January 2025",
+    "publisher": "ICAR-CRIDA, Hyderabad",
+    "url": "https://epubs.icar.org.in/index.php/IndFarm/article/download/163897/59176/452095"
+  },
+  "crida-soilwater-2019": {
+    "title": "Soil and water management practices for climate resilient rainfed agriculture. Indian Farming 69(11): 21-25, November 2019",
+    "publisher": "ICAR-CRIDA, Hyderabad",
+    "url": "https://epubs.icar.org.in/index.php/IndFarm/article/download/97014/38629/250202"
+  },
+  "crida-farmerfirst-2025": {
+    "title": "Effective utilization of harvested water: Farmer FIRST Programme. Indian Farming 75(10): 28-30, October 2025",
+    "publisher": "ICAR-CRIDA, Hyderabad",
+    "url": "https://epubs.icar.org.in/index.php/IndFarm/article/download/174436/64151/505238"
+  },
+  "crida-contingency-karimnagar": {
+    "title": "District Agriculture Contingency Plan: Karimnagar (2011), excess-rain measures",
+    "publisher": "ICAR-CRIDA",
+    "url": "https://www.icar-crida.res.in/CP/Telangana/AP15-Karimnagar%2031.1.2011.pdf"
+  },
+  "pib-shc-2025": {
+    "title": "Impact of Soil Health Card Scheme on soil fertility and agricultural productivity, 21 March 2025",
+    "publisher": "Press Information Bureau, Ministry of Agriculture & Farmers Welfare",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2113718"
+  }
+}

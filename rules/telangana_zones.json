@@ -1,0 +1,145 @@
+{
+  "version": "1.0.0",
+  "source": "skltghu-zones",
+  "notes": [
+    "Agro-climatic zones describe climate and soils over many districts. They do not say whether a field lies on plains or plateau, so landscape is always asked separately.",
+    "The source uses the names Warangal Urban and Warangal Rural. These districts were renamed Hanumakonda and Warangal in 2021; current names are used here.",
+    "Crop lists come from the horticultural university, so they cover horticultural crops only."
+  ],
+  "zones": {
+    "northern": {
+      "name": "Northern Telangana",
+      "districts": [
+        "Adilabad",
+        "Kumuram Bheem Asifabad",
+        "Nirmal",
+        "Mancherial",
+        "Nizamabad",
+        "Jagtial",
+        "Peddapalli",
+        "Kamareddy",
+        "Rajanna Sircilla",
+        "Karimnagar"
+      ],
+      "annual_rainfall_mm": {
+        "mean": 1033,
+        "range": [
+          867,
+          1189
+        ]
+      },
+      "southwest_monsoon_share_pct": 81,
+      "northeast_monsoon_share_pct": 10,
+      "annual_mean_temperature_c": [
+        26.7,
+        27.2
+      ],
+      "soils": "Red soils of different textures (45%), black soils (24%), calcareous soils (20%)",
+      "horticultural_crops_listed": [
+        "mango",
+        "sapota",
+        "guava",
+        "custard apple",
+        "tomato",
+        "french beans",
+        "leafy vegetables",
+        "green chilli",
+        "turmeric",
+        "coriander"
+      ]
+    },
+    "central": {
+      "name": "Central Telangana",
+      "districts": [
+        "Sangareddy",
+        "Medak",
+        "Siddipet",
+        "Jangaon",
+        "Hanumakonda",
+        "Warangal",
+        "Mahabubabad",
+        "Jayashankar Bhupalpally",
+        "Mulugu",
+        "Bhadradri Kothagudem",
+        "Khammam"
+      ],
+      "annual_rainfall_mm": {
+        "mean": 978,
+        "range": [
+          779,
+          1213
+        ]
+      },
+      "southwest_monsoon_share_pct": 77,
+      "northeast_monsoon_share_pct": 13,
+      "annual_mean_temperature_c": [
+        26.8,
+        27.9
+      ],
+      "soils": "Red soils (54%), calcareous soils (13%), colluvial soils (8%), black soils (6%)",
+      "horticultural_crops_listed": [
+        "mango",
+        "guava",
+        "banana",
+        "custard apple",
+        "oil palm",
+        "coconut",
+        "cashew",
+        "watermelon",
+        "papaya",
+        "tomato",
+        "brinjal",
+        "potato",
+        "onion",
+        "chillies",
+        "ginger"
+      ]
+    },
+    "southern": {
+      "name": "Southern Telangana",
+      "districts": [
+        "Vikarabad",
+        "Medchal-Malkajgiri",
+        "Hyderabad",
+        "Yadadri Bhuvanagiri",
+        "Rangareddy",
+        "Mahabubnagar",
+        "Nalgonda",
+        "Suryapet",
+        "Wanaparthy",
+        "Nagarkurnool",
+        "Narayanpet",
+        "Jogulamba Gadwal"
+      ],
+      "annual_rainfall_mm": {
+        "mean": 731,
+        "range": [
+          606,
+          853
+        ]
+      },
+      "southwest_monsoon_share_pct": 71,
+      "northeast_monsoon_share_pct": 18,
+      "annual_mean_temperature_c": [
+        26.9,
+        27.8
+      ],
+      "soils": "Red soils of varied depth (54.8%), alluvial-colluvial soils, calcareous soils (11.2%)",
+      "horticultural_crops_listed": [
+        "grapes",
+        "papaya",
+        "sweet orange",
+        "mango",
+        "custard apple",
+        "watermelon",
+        "pomegranate",
+        "tomato",
+        "brinjal",
+        "okra",
+        "gourds",
+        "onion",
+        "leafy vegetables"
+      ]
+    }
+  }
+}

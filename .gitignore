@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+frontend/dist/
+.env
+# third-party downloads: re-create with `python -m scripts.download_data`
+data/external/
+# intermediate: every tuned model, re-created by `python -m ml.train`
+ml/artifacts/candidates.joblib
+.gstack/
